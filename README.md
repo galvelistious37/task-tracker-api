@@ -9,8 +9,15 @@ Java 27 image, so the host machine does not need Java 27 installed locally.
 - Docker with Docker Compose
 - A Docker image named `java27-utility` that includes Java 27 and a shell
 
-The Compose file expects `java27-utility` to already be available locally; this
-repository does not currently include instructions for building that image.
+The Compose file expects `java27-utility` to already be available locally.
+Build it using the
+[Java 27 utility container repository](https://github.com/galvelistious37/java-27-utility-container):
+
+```sh
+git clone https://github.com/galvelistious37/java-27-utility-container.git
+docker build -t java27-utility java-27-utility-container
+```
+
 The Maven wrapper downloads Maven into a persistent container volume if needed.
 
 ## Run the application
