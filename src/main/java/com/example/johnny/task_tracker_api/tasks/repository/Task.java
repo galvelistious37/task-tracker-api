@@ -1,4 +1,4 @@
-package com.example.johnny.task_tracker_api.tasks;
+package com.example.johnny.task_tracker_api.tasks.repository;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
